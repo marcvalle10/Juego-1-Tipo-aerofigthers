@@ -1,0 +1,79 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="AeroFighters Clone (Assignment)"
+run/main_scene="res://scenes/menu.tscn"
+config/features=PackedStringArray("4.5")
+config/icon="res://icon.png"
+
+[autoload]
+
+GameState="*res://scripts/game_state.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[input]
+
+shoot={
+"deadzone": 0.5,
+"events": [{
+"alt_pressed": false,
+"ctrl_pressed": false,
+"device": -1,
+"keycode": 90,
+"location": 0,
+"meta_pressed": false,
+"physical_keycode": 90,
+"pressed": false,
+"shift_pressed": false,
+"type": "InputEventKey",
+"unicode": 122
+}, {
+"alt_pressed": false,
+"ctrl_pressed": false,
+"device": -1,
+"keycode": 32,
+"location": 0,
+"meta_pressed": false,
+"physical_keycode": 32,
+"pressed": false,
+"shift_pressed": false,
+"type": "InputEventKey",
+"unicode": 32
+}]
+}
+pause={
+"deadzone": 0.5,
+"events": [{
+"alt_pressed": false,
+"ctrl_pressed": false,
+"device": -1,
+"keycode": 16777217,
+"location": 0,
+"meta_pressed": false,
+"physical_keycode": 16777217,
+"pressed": false,
+"shift_pressed": false,
+"type": "InputEventKey",
+"unicode": 0
+}]
+}

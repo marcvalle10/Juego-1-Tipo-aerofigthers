@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://7inrsjhct2cq"]
+
+[ext_resource type="Script" uid="uid://bwdfvgipgpse4" path="res://scripts/menu.gd" id="1"]
+
+[node name="Menu" type="Control" unique_id=1672508379]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="." unique_id=527894225]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.06, 0.1, 1)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=2099315429]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center" unique_id=1513932722]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/VBox" unique_id=1060087294]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "AeroFighters"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Center/VBox" unique_id=1626627657]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Tarea  de Videojuegos 1 (1 nivel)
+Mover: Flechas / WASD  •  Disparar: Z o Espacio"
+horizontal_alignment = 1
+
+[node name="ShipLabel" type="Label" parent="Center/VBox" unique_id=1786657774]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Nave seleccionada: Falcon (balanceada)"
+horizontal_alignment = 1
+
+[node name="ShipButtons" type="HBoxContainer" parent="Center/VBox" unique_id=267082544]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Ship0" type="Button" parent="Center/VBox/ShipButtons" unique_id=679449263]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+text = "Falcon"
+
+[node name="Ship1" type="Button" parent="Center/VBox/ShipButtons" unique_id=52342379]
+layout_mode = 2
+toggle_mode = true
+text = "Wasp"
+
+[node name="Start" type="Button" parent="Center/VBox" unique_id=1218364329]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Iniciar"
+
+[node name="Hint" type="Label" parent="Center/VBox" unique_id=911520184]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Objetivo: sobrevive y destruye enemigos para sumar puntos.
+Pierdes una vida al recibir impacto."
+horizontal_alignment = 1
