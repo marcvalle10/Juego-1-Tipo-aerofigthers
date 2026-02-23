@@ -1,11 +1,11 @@
 # AeroFighters Clone (Godot 4) — Tarea SHMUP
 
 # Integrantes del equipo:
-Anduaga Nieblas Sebastian
-Atondo Ojeda  Dario Alejandro
-Montaño Gastelum Jose Antonio
-Salcido Gutiérrez Daniel Antonio
-Vallejo Leyva Marcos
+- Anduaga Nieblas Sebastian
+- Atondo Ojeda  Dario Alejandro
+- Montaño Gastelum Jose Antonio
+- Salcido Gutiérrez Daniel Antonio
+- Vallejo Leyva Marcos
 
 # Proyecto mínimo tipo **Aero Fighters (AeroFighters)** para cumplir:
 - Selección de nave (2 opciones).
